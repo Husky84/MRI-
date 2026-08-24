@@ -64,6 +64,11 @@ The datasets analyzed during the current study are available in the Chinese Glio
 Derived data​ (e.g., out2.csv): Available from the corresponding author upon reasonable request, in compliance with CGGA regulations.
 Example Format: example_out2.csv in this repository demonstrates the required input format.
 
+🍗 Other
+This repository contains the deep learning component of our project, including radiomics model predictions and relevant outcome data. For the complete set of 
+analytical scripts (bulk RNA, single-cell, spatial transcriptomics, and imaging preprocessing) as well as comprehensive model performance evaluation, please 
+visit the main project repository: https://github.com/dataflies/NETS_glioma_multiomics.
+
 🙏 Acknowledgements
 
 Thanks to the CGGA consortium for providing the invaluable glioma dataset.
